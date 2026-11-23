@@ -23,11 +23,11 @@ I'm Chenglong Ma (马成龙).
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#231](https://github.com/ChenglongMa/zoplicate/issues/231#issuecomment-6328481288) in [ChenglongMa/zoplicate](https://github.com/ChenglongMa/zoplicate)
-2. 🗣 Commented on [#230](https://github.com/ChenglongMa/zoplicate/issues/230#issuecomment-6186244496) in [ChenglongMa/zoplicate](https://github.com/ChenglongMa/zoplicate)
-3. 🗣 Commented on [#230](https://github.com/ChenglongMa/zoplicate/issues/230#issuecomment-6115609340) in [ChenglongMa/zoplicate](https://github.com/ChenglongMa/zoplicate)
-4. 🗣 Commented on [#228](https://github.com/ChenglongMa/zoplicate/pull/228#issuecomment-5901730729) in [ChenglongMa/zoplicate](https://github.com/ChenglongMa/zoplicate)
-5. 🔒 Closed issue [#222](https://github.com/ChenglongMa/zoplicate/issues/222) in [ChenglongMa/zoplicate](https://github.com/ChenglongMa/zoplicate)
+1. 🗣 Commented on [#29](https://github.com/ChenglongMa/LOLauncher/issues/29#issuecomment-7087137316) in [ChenglongMa/LOLauncher](https://github.com/ChenglongMa/LOLauncher)
+2. 🗣 Commented on [#28](https://github.com/ChenglongMa/LOLauncher/issues/28#issuecomment-7087083382) in [ChenglongMa/LOLauncher](https://github.com/ChenglongMa/LOLauncher)
+3. 🚀 Published release [LOLauncher 1.3.0](https://github.com/ChenglongMa/LOLauncher/releases/tag/1.3.0) in [ChenglongMa/LOLauncher](https://github.com/ChenglongMa/LOLauncher)
+4. 🎉 Merged PR [#31](https://github.com/ChenglongMa/LOLauncher/pull/31) in [ChenglongMa/LOLauncher](https://github.com/ChenglongMa/LOLauncher)
+5. 💪 Opened PR [#31](https://github.com/ChenglongMa/LOLauncher/pull/31) in [ChenglongMa/LOLauncher](https://github.com/ChenglongMa/LOLauncher)
 <!--END_SECTION:activity-->
 
 ---
