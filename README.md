@@ -23,11 +23,11 @@ I'm Chenglong Ma (马成龙).
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#34](https://github.com/ChenglongMa/LOLauncher/issues/34#issuecomment-7905130977) in [ChenglongMa/LOLauncher](https://github.com/ChenglongMa/LOLauncher)
-2. 🗣 Commented on [#35](https://github.com/ChenglongMa/LOLauncher/pull/35#issuecomment-7797358732) in [ChenglongMa/LOLauncher](https://github.com/ChenglongMa/LOLauncher)
-3. 🗣 Commented on [#34](https://github.com/ChenglongMa/LOLauncher/issues/34#issuecomment-7733720458) in [ChenglongMa/LOLauncher](https://github.com/ChenglongMa/LOLauncher)
-4. 🗣 Commented on [#34](https://github.com/ChenglongMa/LOLauncher/issues/34#issuecomment-7733565462) in [ChenglongMa/LOLauncher](https://github.com/ChenglongMa/LOLauncher)
-5. 🗣 Commented on [#29](https://github.com/ChenglongMa/LOLauncher/issues/29#issuecomment-7087137316) in [ChenglongMa/LOLauncher](https://github.com/ChenglongMa/LOLauncher)
+1. 🗣 Commented on [#237](https://github.com/ChenglongMa/zoplicate/issues/237#issuecomment-8203128355) in [ChenglongMa/zoplicate](https://github.com/ChenglongMa/zoplicate)
+2. 🗣 Commented on [#34](https://github.com/ChenglongMa/LOLauncher/issues/34#issuecomment-7905130977) in [ChenglongMa/LOLauncher](https://github.com/ChenglongMa/LOLauncher)
+3. 🗣 Commented on [#35](https://github.com/ChenglongMa/LOLauncher/pull/35#issuecomment-7797358732) in [ChenglongMa/LOLauncher](https://github.com/ChenglongMa/LOLauncher)
+4. 🗣 Commented on [#34](https://github.com/ChenglongMa/LOLauncher/issues/34#issuecomment-7733720458) in [ChenglongMa/LOLauncher](https://github.com/ChenglongMa/LOLauncher)
+5. 🗣 Commented on [#34](https://github.com/ChenglongMa/LOLauncher/issues/34#issuecomment-7733565462) in [ChenglongMa/LOLauncher](https://github.com/ChenglongMa/LOLauncher)
 <!--END_SECTION:activity-->
 
 ---
